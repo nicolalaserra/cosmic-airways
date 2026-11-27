@@ -1,1 +1,7 @@
-Carica tutti i file di questa cartella nella root del repository cosmic-airways (non lo ZIP). Settings > Pages > Deploy from a branch > main > / (root) > Save. Prova il sito con un codice errato e poi KWL90.034SI. Su alcuni telefoni il video richiede un ulteriore tocco per avviarsi. Il codice è controllato nel browser: non è autenticazione sicura. Il video è una sequenza illustrata, non una ripresa reale.
+COSMIC AIRWAYS — aggiornamento finale
+Caricare tutti i file estratti nella root del repository, sovrascrivendo quelli esistenti.
+Il video dura 30 secondi ed è senza musica; restano gli effetti sonori del terminale.
+Codice: KWL90.034SI. Verificare su smartphone dopo la pubblicazione.
+
+Musica: Richard Strauss – Also sprach Zarathustra, Phillip Milman / Lud and Schlatts Musical Emporium. CC BY 4.0. Estratto, volume e dissolvenze modificati.
+https://commons.wikimedia.org/wiki/File:Richard_Strauss_-_Also_Sprach_Zarathustra_-_Phillip_Milman_-_Lud_and_Schlatts_Musical_Emporium.wav
